@@ -274,11 +274,15 @@
             <circle cx="42" cy="43" r="1.8" fill="#22241F" />
           </svg>
         </div>
+        <div id="lang-switcher" style="display:flex; gap:6px; align-items:center;">
+  <button type="button" data-lang="bg" onclick="setLanguage('bg')">BG</button>
+  <button type="button" data-lang="en" onclick="setLanguage('en')">EN</button>
+</div>
         <div>
-          <h1 class="text-xl sm:text-2xl lg:text-[26px] font-extrabold tracking-tight text-[#1E2A1E] leading-tight">
+          <h1 data-i18n="appTitle class="text-xl sm:text-2xl lg:text-[26px] font-extrabold tracking-tight text-[#1E2A1E] leading-tight">
             ГРАДИНАРСКИ КАЛЕНДАР
           </h1>
-          <p class="text-xs text-muted hidden sm:block">
+          <p data-i18n="subtitle class="text-xs text-muted hidden sm:block">
             Щракнете на дата за задачи и бележки • Запазва се автоматично на устройството
           </p>
         </div>
